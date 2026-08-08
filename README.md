@@ -1,4 +1,4 @@
-# Video Over App 🚀
+# Speak English App 🚀
 
 > Master English through immersion with interactive YouTube video transcripts.
 
@@ -12,7 +12,7 @@
 ---
 
 ## 📺 Project Overview
-**Video Over** is a specialized language learning application designed to help users improve their English proficiency through contextual learning. By integrating YouTube speaking videos with synchronized, interactive transcripts, it provides an immersive environment for language acquisition.
+**Speak English** is a specialized language learning application designed to help users improve their English proficiency through contextual learning. By integrating YouTube speaking videos with synchronized, interactive transcripts, it provides an immersive environment for language acquisition.
 
 ## App Screenshots
 <div align="center">
@@ -38,12 +38,6 @@
 - **Secure Authentication**: Robust user sign-in and profile management powered by **Google Sign-In**.
 - **Offline Reliability**: Local data persistence using **Flutter Secure Storage** for session management and user preferences.
 - **Premium UI/UX**: A sleek, responsive interface built with the **Outfit** font family and modern Flutter design patterns.
-
-## 📦 Direct Download
-Get the latest build for Android:
-
-- [📲 Download APK (ARM64)](https://github.com/Mahmoud-Alawady/video_over_app/releases/download/latest/app-arm64-v8a-release.apk)
-- [📲 Download APK (ARMv7)](https://github.com/Mahmoud-Alawady/video_over_app/releases/download/latest/app-armeabi-v7a-release.apk)
 
 
 ## Tech Stack
@@ -77,7 +71,7 @@ To get a local copy up and running, follow these simple steps:
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/Mahmoud-Alawady/video_over_app.git
+   git clone https://github.com/Mahmoud-Alawady/speak-english.git
    ```
 2. **Install dependencies**:
    ```bash
