@@ -29,7 +29,7 @@ class MyApp extends StatelessWidget {
       ],
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
-        title: 'Video Over',
+        title: 'Speak English',
         theme: AppTheme.darkTheme,
         home: BlocConsumer<AuthCubit, AuthState>(
           listener: (context, state) {

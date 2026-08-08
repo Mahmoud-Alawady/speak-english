@@ -89,16 +89,16 @@ class LoginPage extends StatelessWidget {
                               children: [
                                 // Logo icon/header
                                 Padding(
-                                  padding: const EdgeInsets.all(20),
+                                  padding: const EdgeInsets.all(6),
                                   child: Image.asset(
                                     'assets/icons/logo_no_pg.png',
-                                    width: 120,
-                                    height: 120,
+                                    width: 220,
+                                    height: 220,
                                   ),
                                 ),
                                 const SizedBox(height: 24),
                                 Text(
-                                  'Video Over',
+                                  'Speak English',
                                   style: Theme.of(context)
                                       .textTheme
                                       .headlineLarge
@@ -133,9 +133,10 @@ class LoginPage extends StatelessWidget {
                       const SizedBox(height: 32),
                       Text(
                         'By continuing, you agree to our Terms & Privacy',
-                        style: Theme.of(
-                          context,
-                        ).textTheme.bodySmall?.copyWith(color: Colors.white38),
+                        style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                          color: Colors.white38,
+                          fontSize: 12,
+                        ),
                       ),
                     ],
                   ),
